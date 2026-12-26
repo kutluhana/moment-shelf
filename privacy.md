@@ -4,6 +4,9 @@ Last updated: December 26, 2026
 
 Moment Shelf ("the app") is made by Kutluhan Palalıoğlu. Contact: [kutluhana@icloud.com](mailto:kutluhana@icloud.com)
 
+**In short: we do not collect your data.** There are no accounts, ads or analytics.
+Our server uses a video's link only to do what you asked, then deletes it.
+
 ## Kept only on your phone
 
 Your videos, thumbnails, transcripts, the moments and notes you add, and where
