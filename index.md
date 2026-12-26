@@ -20,6 +20,3 @@ in the search results. Automatic transcripts can contain mistakes.
 
 **How do I delete my data?**
 See the [Privacy Policy](privacy.md).
-
-**I own a video and have a copyright concern.**
-Write to [kutluhana@icloud.com](mailto:kutluhana@icloud.com) with the link to the video.

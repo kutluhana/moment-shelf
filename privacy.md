@@ -22,6 +22,9 @@ Links you share to the app also wait on your phone until the app opens.
 We do not use accounts, and the app sends no ID for you or your phone.
 Transcripts are made on our own server. The audio is not sent to an AI company.
 
+Videos and transcripts are deleted from the server after delivery, or within about an
+hour if the app is closed.
+
 ## Who else is involved
 
 - Our server contacts the website in your link to fetch the video. That website
