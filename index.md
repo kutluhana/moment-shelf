@@ -3,7 +3,7 @@
 Questions or problems? Write to [kutluhana@icloud.com](mailto:kutluhana@icloud.com).
 
 **How do I add a video?**
-Add its link in the app, or choose "Save to Moment Shelf" from another app's share menu.
+Add its link in the app.
 
 **My shared video isn't there.**
 Open the app and wait a moment. It collects shared videos when it opens.
